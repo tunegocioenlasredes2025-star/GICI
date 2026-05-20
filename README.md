@@ -21,11 +21,12 @@ Sin build step. Sin dependencias instalables. Listo para servir.
 ```
 .
 ├── index.html              # Sitio completo (one-pager con 4 secciones)
-├── public/
+├── assets/
 │   ├── favicon.svg         # Favicon SVG
 │   └── images/
 │       └── logo.png        # Logo oficial GICI
 ├── vercel.json             # Configuración de despliegue + headers de seguridad
+├── package.json            # Marca el repo como sitio estático (sin build)
 └── README.md
 ```
 
